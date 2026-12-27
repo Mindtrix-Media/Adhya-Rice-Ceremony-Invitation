@@ -1,8 +1,6 @@
 import React, { useEffect, useState } from 'react';
-import { Calendar } from 'lucide-react';
 import { Reveal } from './Reveal';
 import {
-  downloadCeremonyIcs,
   ORNATE_PARCHMENT_BG_PATH,
   CEREMONY_COPY,
   CEREMONY_DATE_ISO,
@@ -204,18 +202,6 @@ export const SaveTheDate: React.FC = () => {
                 </div>
               ))}
             </dl>
-          </Reveal>
-
-          {/* Minimal Add to Calendar Pill matching Hero scroll pill */}
-          <Reveal delay={0.28}>
-            <button
-              type="button"
-              onClick={downloadCeremonyIcs}
-              className="inline-flex items-center gap-1.5 rounded-full bg-[#8E1A22] hover:bg-[#73141B] text-[#FFFBF2] border border-[#E5A93B]/80 px-[clamp(16px,4.6cqw,24px)] py-[clamp(6px,0.9cqh,8px)] text-[clamp(10.5px,2.8cqw,12.5px)] font-semibold tracking-wide shadow-sm transition-colors cursor-pointer"
-            >
-              <Calendar className="w-[clamp(11px,3cqw,13.5px)] h-[clamp(11px,3cqw,13.5px)] text-[#F7CE78]" aria-hidden="true" />
-              <span>{copy.addToCalendar}</span>
-            </button>
           </Reveal>
         </div>
       </div>
