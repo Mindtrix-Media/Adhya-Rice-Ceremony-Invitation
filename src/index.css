@@ -1,0 +1,71 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Noto Serif Bengali", "Cormorant Garamond", Georgia, serif;
+  --font-body: "Noto Serif Bengali", "Hind Siliguri", "Lora", Georgia, serif;
+  --color-ivory: #fff8eb;
+  --color-ivory-soft: #fcf4e3;
+  --color-ivory-deep: #f4e5c8;
+  --color-vermilion: #b52b1e;
+  --color-vermilion-dark: #932016;
+  --color-marigold: #d98d1e;
+  --color-marigold-light: #f0b543;
+  --color-leaf: #3f6e24;
+  --color-ink: #3b2114;
+  --color-ink-muted: #6e4a35;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-body);
+    background-color: #fff8eb;
+    color: #3b2114;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-display);
+    text-wrap: balance;
+    line-height: 1.35;
+  }
+}
+
+/* Warm terracotta-marigold backdrop framing the centered portrait card on tablet & desktop */
+.desktop-ceremonial-backdrop {
+  background-color: #3b170b;
+  background-image:
+    radial-gradient(circle at 50% 30%, rgba(196, 125, 26, 0.28) 0%, rgba(74, 28, 14, 0.88) 54%, rgba(36, 12, 6, 0.98) 100%),
+    url("data:image/svg+xml,%3Csvg width='72' height='72' viewBox='0 0 72 72' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='%23F0B543' stroke-opacity='0.11' stroke-width='1'%3E%3Cpath d='M36 6L46 26L66 36L46 46L36 66L26 46L6 36L26 26Z'/%3E%3Ccircle cx='36' cy='36' r='5'/%3E%3Ccircle cx='0' cy='0' r='3'/%3E%3Ccircle cx='72' cy='0' r='3'/%3E%3Ccircle cx='0' cy='72' r='3'/%3E%3Ccircle cx='72' cy='72' r='3'/%3E%3C/g%3E%3C/svg%3E");
+}
+
+/* Soft warm ivory parchment base matching the Annaprashan artwork */
+.parchment-canvas {
+  background-color: #fff8eb;
+  background-image:
+    radial-gradient(ellipse at 50% 0%, rgba(255, 253, 248, 0.85) 0%, rgba(255, 248, 235, 0) 65%),
+    radial-gradient(ellipse at 15% 45%, rgba(240, 214, 165, 0.25) 0%, transparent 55%),
+    radial-gradient(ellipse at 85% 65%, rgba(240, 214, 165, 0.22) 0%, transparent 55%);
+}
+
+.parchment-sheet {
+  background-color: #fffaf0;
+  background-image:
+    radial-gradient(circle at 50% 25%, rgba(255, 253, 248, 0.9) 0%, rgba(252, 244, 227, 0.45) 75%, rgba(244, 229, 200, 0.5) 100%);
+}
+
+/* Delicate gold & vermilion double frame for fallback sheets */
+.ceremonial-dotted-frame {
+  border: 1.5px solid rgba(201, 134, 34, 0.72);
+  position: relative;
+}
+
+.ceremonial-dotted-frame::after {
+  content: "";
+  position: absolute;
+  inset: 5px;
+  border: 1px dashed rgba(181, 43, 30, 0.35);
+  pointer-events: none;
+  border-radius: inherit;
+}
