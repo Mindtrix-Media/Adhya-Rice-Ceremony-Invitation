@@ -28,6 +28,7 @@ export const IntroVideo: React.FC<IntroVideoProps> = ({ onComplete }) => {
     if (!video) return;
 
     setPhase('playing');
+    video.preload = 'auto';
     video.muted = false;
     video.volume = 1;
     video.currentTime = 0;
@@ -71,7 +72,7 @@ export const IntroVideo: React.FC<IntroVideoProps> = ({ onComplete }) => {
       <video
         ref={videoRef}
         src={`${introVideo}#t=0.001`}
-        preload="auto"
+        preload="metadata"
         playsInline
         onEnded={handleEnded}
         onError={handleEnded}
