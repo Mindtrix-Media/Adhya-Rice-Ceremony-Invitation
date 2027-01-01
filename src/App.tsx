@@ -1,6 +1,7 @@
-import React, { useEffect } from 'react';
+import React, { useEffect, useState } from 'react';
 import { MotionConfig } from 'framer-motion';
 import Lenis from 'lenis';
+import { IntroVideo } from './components/IntroVideo';
 import { Hero } from './components/Hero';
 import { SaveTheDate } from './components/SaveTheDate';
 // import { Gallery } from './components/Gallery';
@@ -11,6 +12,8 @@ import { Footer } from './components/Footer';
 import { Reveal } from './components/Reveal';
 
 export default function App() {
+  const [showIntro, setShowIntro] = useState(true);
+
   useEffect(() => {
     if ('scrollRestoration' in window.history) {
       window.history.scrollRestoration = 'manual';
@@ -19,6 +22,10 @@ export default function App() {
       window.history.replaceState(null, '', window.location.pathname);
     }
     window.scrollTo(0, 0);
+  }, []);
+
+  useEffect(() => {
+    if (showIntro) return;
 
     const lenis = new Lenis({
       duration: 1.05,
@@ -38,10 +45,12 @@ export default function App() {
       cancelAnimationFrame(rafId);
       lenis.destroy();
     };
-  }, []);
+  }, [showIntro]);
 
   return (
     <MotionConfig reducedMotion="user">
+    {showIntro && <IntroVideo onComplete={() => setShowIntro(false)} />}
+
     {/* Full-viewport warm terracotta-marigold backdrop fixed on tablet & desktop */}
     <div className="min-h-[100dvh] w-full flex justify-center relative">
       <div
