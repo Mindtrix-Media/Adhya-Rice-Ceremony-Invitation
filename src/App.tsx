@@ -2,6 +2,7 @@ import React, { useEffect, useState } from 'react';
 import { MotionConfig } from 'framer-motion';
 import Lenis from 'lenis';
 import { IntroVideo } from './components/IntroVideo';
+import { BackgroundMusic } from './components/BackgroundMusic';
 import { Hero } from './components/Hero';
 import { SaveTheDate } from './components/SaveTheDate';
 // import { Gallery } from './components/Gallery';
@@ -50,6 +51,7 @@ export default function App() {
   return (
     <MotionConfig reducedMotion="user">
     {showIntro && <IntroVideo onComplete={() => setShowIntro(false)} />}
+    <BackgroundMusic active={!showIntro} />
 
     {/* Full-viewport warm terracotta-marigold backdrop fixed on tablet & desktop */}
     <div className="min-h-[100dvh] w-full flex justify-center relative">
