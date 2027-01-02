@@ -101,7 +101,7 @@ export const CEREMONY_COPY = {
   },
   events: {
     kicker: '২৭শে মাঘ ১৪৩৩ · 11th February 2027',
-    heading: 'অনুষ্ঠান সূচী ও পরিবার',
+    heading: 'আমাদের পরিবার',
     lead: 'বৃহস্পতিবার মধ্যাহ্নে · দুর্গাপুর–১২',
     scheduleTab: 'অনুষ্ঠান সূচী',
     familyTab: 'পরিবার পরিচিতি',

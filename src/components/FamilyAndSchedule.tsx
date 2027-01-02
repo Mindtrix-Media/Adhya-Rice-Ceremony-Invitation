@@ -11,7 +11,6 @@ export const FamilyAndSchedule: React.FC = () => {
   const copy = CEREMONY_COPY;
 
   const activeRows = FAMILY_MEMBERS;
-  const activeHeading = copy.events.familyTab;
 
   return (
     <section
@@ -76,7 +75,7 @@ export const FamilyAndSchedule: React.FC = () => {
           {/* Details Card styled to match SaveTheDateSection ivory & fine gold frame */}
           <Reveal
             delay={0.2}
-            className="relative w-[86%] rounded-2xl bg-[#FFFCF4]/82 backdrop-blur-[1px] border border-[#D99B38]/65 ring-1 ring-inset ring-[#F3D38D]/50 px-[3.6cqw] pt-[2.2cqh] pb-[1.45cqh] shadow-[0_6px_22px_rgba(168,106,20,0.08)]"
+            className="relative w-[86%] rounded-2xl bg-[#FFFCF4]/82 backdrop-blur-[1px] border border-[#D99B38]/65 ring-1 ring-inset ring-[#F3D38D]/50 px-[3.6cqw] py-[1.45cqh] shadow-[0_6px_22px_rgba(168,106,20,0.08)]"
           >
             <div
               aria-hidden="true"
@@ -89,16 +88,7 @@ export const FamilyAndSchedule: React.FC = () => {
               aria-labelledby="tab-family"
               className="relative z-10 w-full px-0.5 flex flex-col items-center"
             >
-              <h3 className="font-serif text-[clamp(0.98rem,4cqw,1.18rem)] font-semibold text-[#8E1A22] pb-[0.55cqh] leading-none">
-                {activeHeading}
-              </h3>
-
-              <div
-                aria-hidden="true"
-                className="h-[1px] w-full bg-gradient-to-r from-transparent via-[#D99B38]/60 to-transparent"
-              />
-
-              <div className="w-full mt-[0.45cqh]">
+              <div className="w-full">
                 {activeRows.map((row, index) => (
                   <div key={row.id}>
                     <div className="py-[0.95cqh] flex items-center gap-[2cqw]">
