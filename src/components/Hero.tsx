@@ -8,7 +8,6 @@ import { Reveal } from './Reveal';
 export const Hero: React.FC = () => {
   const [heroImgError, setHeroImgError] = useState(false);
   const copy = CEREMONY_COPY.hero;
-  const contact = CEREMONY_COPY.footer;
 
   return (
     <section
@@ -97,12 +96,6 @@ export const Hero: React.FC = () => {
               <br />
               রবীন্দ্র নগর, দুর্গাপুর–১২
             </p>
-            <a
-              href={contact.contactOneHref}
-              className="font-serif italic text-[clamp(12px,min(3.2cqw,1.68cqh),14.5px)] font-medium text-[#9E7124] hover:text-[#8E1A22] transition-colors"
-            >
-              Mob: 7550915428
-            </a>
           </Reveal>
         </div>
 

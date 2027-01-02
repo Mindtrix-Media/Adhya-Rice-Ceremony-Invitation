@@ -6,6 +6,7 @@ import { Reveal } from './Reveal';
 export const InvitationMessage: React.FC = () => {
   const [bgError, setBgError] = useState(false);
   const copy = CEREMONY_COPY.familyMessage;
+  const contact = CEREMONY_COPY.footer;
 
   return (
     <section
@@ -97,6 +98,12 @@ export const InvitationMessage: React.FC = () => {
             <p className="mt-[clamp(3px,0.5cqh,6px)] text-[clamp(10.5px,2.75cqw,12.5px)] font-medium text-[#5C3A1E] leading-snug">
               {copy.residenceAddress}
             </p>
+            <a
+              href={contact.contactOneHref}
+              className="mt-[clamp(3px,0.5cqh,6px)] font-serif italic text-[clamp(11px,2.9cqw,13px)] font-medium text-[#9E7124] hover:text-[#8E1A22] transition-colors"
+            >
+              Mob: 7550915428
+            </a>
           </Reveal>
         </div>
       </div>

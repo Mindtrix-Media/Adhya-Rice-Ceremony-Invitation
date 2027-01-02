@@ -35,7 +35,7 @@ export const Footer: React.FC = () => {
 
       {/* Footer-appropriate closing copy in HeroSection open typography — shifted upward with even gap */}
       <div className="relative z-10 h-full w-full [container-type:size]">
-        <div className="h-full w-full flex flex-col items-center justify-center gap-[clamp(14px,2.3cqh,20px)] text-center px-[15cqw] pt-[16cqh] pb-[39cqh]">
+        <div className="h-full w-full flex flex-col items-center justify-center gap-[clamp(10px,1.7cqh,15px)] text-center px-[14cqw] pt-[14.5cqh] pb-[37.5cqh]">
           {/* Closing Gratitude Line */}
           <Reveal delay={0.08}>
             <p className="text-[clamp(11.5px,min(3cqw,1.58cqh),13.5px)] font-medium text-[#9E7124] leading-snug">
@@ -56,13 +56,18 @@ export const Footer: React.FC = () => {
           </Reveal>
 
           {/* Closing Sign-off, Host & Contact */}
-          <Reveal delay={0.24} className="flex flex-col items-center gap-[clamp(3px,0.55cqh,6px)]">
+          <Reveal delay={0.24} className="flex flex-col items-center gap-[clamp(6px,1cqh,10px)]">
             <p className="text-[clamp(11.5px,min(3cqw,1.58cqh),13.5px)] font-medium text-[#A47A33] leading-snug">
               {copy.blessing}
             </p>
-            <p className="text-[clamp(12px,min(3.2cqw,1.68cqh),14.5px)] font-bold text-[#9E7124] leading-snug">
-              {copy.hostLine}
-            </p>
+            <div className="inline-flex items-start gap-1.5 text-[clamp(12px,min(3.2cqw,1.68cqh),14.5px)] font-bold text-[#9E7124] leading-snug">
+              <span className="shrink-0">বিনীত -</span>
+              <div className="flex flex-col items-start gap-[clamp(1px,0.25cqh,3px)] text-left">
+                <span>শ্রীযুক্ত কালীশরন দাস</span>
+                <span>{copy.fatherLine}</span>
+                <span>{copy.motherLine}</span>
+              </div>
+            </div>
             <a
               href={copy.contactOneHref}
               className="font-serif italic text-[clamp(12px,min(3.15cqw,1.65cqh),14px)] font-medium text-[#9E7124] hover:text-[#8E1A22] transition-colors"

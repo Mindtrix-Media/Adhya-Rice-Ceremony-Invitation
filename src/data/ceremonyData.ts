@@ -31,7 +31,7 @@ export const FAMILY_MEMBERS: CeremonyDetailRow[] = [
   { id: 'father', label: 'পিতা', value: 'শ্রী অনীক দাস' },
   { id: 'mother', label: 'মাতা', value: 'শ্রীমতী পূজা চক্রবর্তী (দাস)' },
   { id: 'paternal-grandfather', label: 'দাদু', value: 'শ্রী কালীশরন দাস' },
-  { id: 'paternal-grandmother', label: 'ঠাকুমা', value: 'চায়না দাস' },
+  { id: 'paternal-grandmother', label: 'ঠাকুমা', value: 'প্রয়াত শ্রীমতী চায়না দাস' },
   { id: 'maternal-grandfather', label: 'দাদু', value: 'শ্রী শান্তনু চক্রবর্তী' },
   { id: 'maternal-grandmother', label: 'দিদা', value: 'শ্রীমতী শর্মিষ্ঠা চক্রবর্তী' },
 ];
@@ -93,7 +93,7 @@ export const CEREMONY_COPY = {
     cardKicker: 'আমন্ত্রণ বার্তা',
     cardTitle: '‘আধ্যা’র শুভ অন্নপ্রাশন',
     quote:
-      'আগামী ২৭শে মাঘ ১৪৩৩ সাল (Thursday, 11th February 2027) আমার দিদিভাই ‘আধ্যার’ শুভ অন্নপ্রাশন অনুষ্ঠান অনুষ্ঠিত হইবে। এতদুপলক্ষ্যে আপনি/আপনারা সপরিবারে উপস্থিত থাকিয়া প্রীতিভোজে যোগদান করিয়া এবং আমার দিদিভাইকে আশীর্বাদ করিয়া বাধিত করিবেন। পত্রদ্বারা নিমন্ত্রণের ত্রুটি মার্জনীয়।',
+      'আগামী ২৭শে মাঘ ১৪৩৩ সাল (Thursday, 11th February 2027) আমার দিদিভাই ‘আধ্যার’ শুভ অন্নপ্রাশন অনুষ্ঠান অনুষ্ঠিত হইবে। এতদুপলক্ষ্যে আপনি/আপনারা সপরিবারে উপস্থিত থাকিয়া প্রীতিভোজে যোগদান করিয়া এবং আমার দিদিভাইকে আশীর্বাদ করিয়া বাধিত করিবেন।',
     signatureLabel: 'বিনীত-',
     signature: 'শ্রীযুক্ত কালীশরন দাস',
     residenceLabel: 'নিবাস',
@@ -123,6 +123,8 @@ export const CEREMONY_COPY = {
     contactOneHref: 'tel:+917550915428',
     blessing: 'পত্রদ্বারা নিমন্ত্রণের ত্রুটি মার্জনীয়।',
     hostLine: 'বিনীত - শ্রীযুক্ত কালীশরন দাস',
+    fatherLine: 'শ্রী অনীক দাস',
+    motherLine: 'শ্রীমতী পূজা চক্রবর্তী (দাস)',
     residenceShort: 'ফ্ল্যাট নংঃ ২৯/৬ এ তপোবন সিটি, বামুনআড়া, দুর্গাপুর–১২',
     backToTop: 'Back to Top',
   },
